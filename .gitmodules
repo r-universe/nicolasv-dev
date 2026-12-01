@@ -8,3 +8,6 @@
 [submodule "drimmR"]
 	path = drimmR
 	url = https://github.com/nicolasv-dev/drimmr
+[submodule "smmR"]
+	path = smmR
+	url = https://github.com/nicolasv-dev/smmr
